@@ -1,3 +1,4 @@
-publier.ps1
-mise-en-ligne-initiale.ps1
-sed*
+# Tout reste sur le PC, sauf la version chiffree (dossier docs). Ne rien ajouter ici.
+/*
+!/.gitignore
+!/docs/
